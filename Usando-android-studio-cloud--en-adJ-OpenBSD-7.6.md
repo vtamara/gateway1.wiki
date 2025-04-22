@@ -7,9 +7,14 @@ Dado que no es posible desarrollar aplicaciones para Android de manera nativa en
 * Para usar github en la instancia remota tuvimos que autenticarnos mediante el navegador. Tuvimos que dar autorización para que jetbrains tuviera acceso de lectura a todos los repositorios públicos y privados
 
 Lo que si resulta posible es:
-1. Hacer preview de lo que se está desarrollando siempre que se use @Composable y @Preview
+1. Hacer preview de cada clase que se desarrolla siempre que se use @Composable y @Preview
 2. Ejecutar en el emulador --que es un poco lento corriendo sobre qemu, pero opera.
 3. Seguir los tutoriales comenzando con https://developer.android.com/get-started/overview
-4. Generar APK con `Build`->`Generate Bundles or APKs` el cual queda en 
+4. Generar APK con `Build`->`Generate Bundles or APKs` el cual queda en `/home/user/proyecto/app/build/outputs/apk/debug/app-debug.apk` y que puede agregarse al git y después descargarse desde el celular.
 
-La posibilidad de hacer preview de kotlin y compose hace muy rápido el desarroll
+
+Conclusiones
+
+* Empleando Android Studio Cloud es posible desarrollar aplicaciones para Android desde adJ/OpenBSD 7.6
+* Aunque el IDE facilita agregar librerías y dependencias, esta parte es dificil. Nos ha ocurrido que el analizador de sintaxis presenta errores que no existen y que sólo vuelve a operar normal reseteando la instancia virtual.
+* La posibilidad de hacer preview de kotlin y compose hace más rápido el desarrollo pero opera más que en hardware emulado o real --toca parar a probar en ambos en todo caso.
