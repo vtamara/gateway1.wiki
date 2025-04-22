@@ -1,4 +1,4 @@
-Dado que no es posible desarrollar aplicaciones para Android de manera nativa en OpenBSD/adJ hemos probado Android Studio Cloud que opera en chrome y que se explica en: https://developer.android.com/studio/preview/android-studio-cloud
+Dado que no es posible desarrollar aplicaciones para Android en OpenBSD/adJ hemos probado Android Studio Cloud que opera en chrome y que se explica en: https://developer.android.com/studio/preview/android-studio-cloud
 
 * Iniciamos el navegador con WASM habilitado
 * Corre en un VNC que resulta relativamente rápido y muy usable en el navegador
